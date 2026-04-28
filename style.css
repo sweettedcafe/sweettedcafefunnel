@@ -1,0 +1,59 @@
+:root {
+    --primary: #8d5524; /* Warm Brown */
+    --accent: #f4a261;  /* Soft Orange */
+    --cream: #fefae0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cream);
+    color: var(--primary);
+    text-align: center;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo-container {
+    position: relative;
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+#ted-logo {
+    width: 100%;
+    border-radius: 50%; /* Adjust if your logo isn't circular */
+}
+
+.speech-bubble {
+    position: absolute;
+    top: -40px;
+    right: -60px;
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    opacity: 0; /* Hidden initially for animation */
+}
+
+.cta-button {
+    background-color: var(--accent);
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+}
